@@ -1,0 +1,5 @@
+Скопируйте сюда Ваш файл lettuce_cnn_candidate_epoch20.pth (без пробела в имени).
+Правильное имя файла: lettuce_cnn_candidate_epoch20.pth
+Правильный путь: models\lettuce_cnn_candidate_epoch20.pth
+Файл скачивается из LettuceAI/08_Models на Google Drive.
+Не переименовывайте модель и не меняйте параметры.
